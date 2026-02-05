@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>С Днем Рождения!</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <audio id="bg-music" loop>
+    <source src="assets/audio/splin-novye-ljudi.mp3" type="audio/mpeg">
+    Твой браузер не поддерживает аудио.
+  </audio>
+
+  <section class="hero">
+    <canvas id="confetti"></canvas>
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1 class="hero-title">ПРИВЕТ</h1>
+        <p class="hero-subtitle">
+          Этот сайт — моя поздравительная открытка. Но прежде чем поздравлять, пройдёмся  
+          <br>по некоторым вещам из жизни именинника!
+        </p>
+      </div>
+      <div class="hero-image-wrap">
+        <img src="assets/img/cace.png" alt="Картинка" class="hero-image">
+      </div>
+    </div>
+    <button id="music-toggle" class="music-btn">
+      <img id="music-icon" src="assets/img/volume-down-fill.png" alt="Музыка">
+    </button>
+  </section>
+
+  <section class="story">
+    <div class="story-content">
+      <div class="story-text">
+        <p class="story-lead">
+          Напоминаю, что мы с тобой познакомились <br>в 2020 году
+          в ролеплее по Сталкеру. Это уже странно.
+        </p>
+        <p>
+          Однако за это время я узнала ещё много странностей:
+          ты оказался младше меня, живёшь на другом конце страны,
+          <br>тоже слепой и почему-то любишь девочек-пауков...
+        </p>
+      </div>
+      <div class="story-image-wrap">
+        <img src="assets/img/слава с айзеком.png" alt="История знакомства">
+      </div>
+    </div>
+  </section>
+
+  <section class="facts">
+    <h2 class="facts-title">Интересные факты</h2>
+    <p class="facts-subtitle">(если вдруг кто-то не знал)</p>
+    <div class="facts-grid">
+      <div class="fact-card accent">
+        <span class="fact-number">1</span>
+        <p>Нет любимого цвета</p>
+      </div>
+      <div class="fact-card">
+        <span class="fact-number">2</span>
+        <p>Фаворит в аниме — «Волчица и пряности»</p>
+      </div>
+      <div class="fact-card">
+        <span class="fact-number">3</span>
+        <p>Исполняется 19</p>
+      </div>
+      <div class="fact-card">
+        <span class="fact-number">4</span>
+        <p>Кактусы</p>
+      </div>
+      <div class="fact-card">
+        <span class="fact-number">5</span>
+        <p>Больше 160 игр в Стиме (и это на 20 больше, чем в 2024)</p>
+      </div>
+      <div class="fact-card">
+        <span class="fact-number">6</span>
+        <p>Я забыла :(</p>
+      </div>
+      <div class="fact-card">
+        <span class="fact-number">7</span>
+        <p>В TikTok репостит Айзека, который я уже отправляла</p>
+      </div>
+      <div class="fact-card">
+        <span class="fact-number">8</span>
+        <p>Держит дома зоопарк</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="photos">
+    <div class="container">
+      <p class="section-lead">
+        Мы никогда не виделись в реальной жизни, поэтому наши совместные фото обычно выглядят так:
+      </p>
+      <div class="photo-main">
+        <img src="assets/img/1.png" alt="Совместное фото 1">
+        <img src="assets/img/2.jpg" alt="Совместное фото 2">
+      </div>
+      <p class="section-sublead">Или так:</p>
+      <div class="collage">
+        <img src="assets/img/7.png" alt="Коллаж 1">
+        <img src="assets/img/10.png" alt="Коллаж 2">
+        <img src="assets/img/6.png" alt="Коллаж 3">
+      </div>
+    </div>
+  </section>
+
+  <section class="drawings">
+    <div class="container">
+      <p class="section-lead">
+        Несмотря на это есть ещё куча моих рисунков. <br>Представим, что это совместные фото
+      </p>
+      <div class="drawings-grid">
+        <img src="assets/img/лол.png" alt="Рисунок 1">
+        <img src="assets/img/бу.png" alt="Рисунок 2">
+        <img src="assets/img/АЛИИИИ.png" alt="Рисунок 3">
+        <img src="assets/img/КОШАЧ.png" alt="Рисунок 4">
+        <img src="assets/img/СЛАВИК НОВЫЙ ГОД.png" alt="Рисунок 5">
+        <img src="assets/img/КАДР_9_СЛОВО_1.png" alt="Рисунок 6">
+      </div>
+    </div>
+  </section>
+
+  <section class="playlist">
+    <div class="container">
+      <h2 class="section-title">Плейлист-ассоциация</h2>
+      <p class="section-lead">
+        У именинника очень интересный музыкальный вкус, поэтому <br>
+        я собрала плейлист-ассоциацию:
+      </p>
+      <div class="playlist-content">
+        <div class="playlist-list">
+          <ul>
+            <li>The rare occasions — Notion</li>
+            <li>Сплин — Храм</li>
+            <li>Машина времени — Брошенный Богом мир</li>
+            <li>Set It Of — fWolf's in sheep clothing</li>
+            <li>Юрий Шевчук — Разговоры на войне</li>
+            <li>Сплин — Джин</li>
+            <li>Noize MC — Вселенная бесконечна?</li>
+            <li>Сова — Гроза</li>
+            <li>ДТ(!) — Друг</li>
+            <li>Uma2rman — Кажется</li>
+            <li>Сплин — Кит</li>
+            <li>Твоё далёко — Коленки</li>
+            <li>Земфира — Мачо</li>
+            <li>Комсомольск — Мозги & деньги</li>
+            <li>Би-2 — Мой друг</li>
+            <li>Би-2 — Скандал</li>
+            <li>Poets Of The Fall — illusion & Dream</li>
+            <li>ricky montgomery — this december</li>
+            <li>Skillet — Whispers in the dark</li>
+            <li>Мураками — Минуты</li>
+            <li>Краснознамённая дивизия имени моей бабушки — Песочница</li>
+          </ul>
+        </div>
+        <div class="playlist-image">
+          <a href="https://music.yandex.ru/playlists/3098e9e7-18bd-ecd4-b60e-f6dd994b49e7?utm_source=web&utm_medium=copy_link" target="_blank" class="playlist-btn">
+            Послушать
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wishes">
+    <div class="container">
+      <p class="section-lead">
+        Также я собрала небольшую коллекцию пожеланий от друзей. 
+        <br>Тут мало, но они очень душевные
+      </p>
+      <div class="wishes-grid">
+        <div class="wish-card">
+          <img src="assets/img/ДИМА.png" alt="Друг 1">
+          <div class="wish-text">
+            <p>«Ёу Слава е-е ты ваще крутой и весёлый  поц е-е ёу ё
+и поздравляю тебя ё ё с целым девятнадцатилетием ё ёущкере,
+желаю е-ё чтобы ёу у тебя все е-е получалось ёу всегда ваще е-е
+и всегда был позитив в жизни ёу, чтобы всегда е ёу было
+с кем время провести и кайфа в жизни побольше эщкере е😎😎😎»
+
+(это типо в стиле рэпа)</p>
+            <span>Дима</span>
+          </div>
+        </div>
+        <div class="wish-card">
+          <img src="assets/img/ВАНЯ.png" alt="Друг 2">
+          <div class="wish-text">
+            <p>«Чтоб хуй стоял на фембоев паучков, чтобы Император тобой гордился, чтобы все в жизни было хорошо»</p>
+            <span>Ваня</span>
+          </div>
+        </div>
+        <div class="wish-card">
+          <img src="assets/img/ДЕН.png" alt="Друг 3">
+          <div class="wish-text">
+            <p>«Чтобы больше не совершал ошибок и проверял, что кидает себе в дс.
+Чтобы больше не придумавал названия предметам, у которых и так уже есть названия.
+И чтобы хорошо у него всё было с пенисом и вообще»</p>
+            <span>Денис</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="container">
+      <div class="final-content">
+        <div class="final-image">
+          <img src="assets/img/я.png" alt="Финальное фото">
+        </div>
+        <div class="final-text">
+          <h2 class="final-title">Итак...</h2>
+          <div class="final-message">
+            <p>СЛАВИК,</p>
+            <p>с каждым годом ты меняешься: становишься старше <br> и умнее (совсем обнаглел).<br>
+                В тебе много ценного, много светлого. <br> Хотелось бы пожелать простого счастья <br> и побольше уверенности;<br>
+                Оставайся собой и иди к тому, что называется <br> «светлое будущее».<br>
+                Сколько бы не прошло лет, а прошло их не так уж и мало, <br>
+                ты всё равно останешься моим самым лучшим другом, <br>
+                которого я ценю, уважаю и люблю.</p>
+            <p class="final-signature">Со всем самым прекрасным <br>и волшебным,<br>ЛИЗО</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
